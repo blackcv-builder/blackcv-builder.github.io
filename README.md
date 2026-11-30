@@ -1,20 +1,15 @@
-# BLack CV Builder (ATS)
+# ATS CV Builder (Arabic / English)
 
-Arabic / English (RTL) single-page tool that builds ATS-friendly CVs. No build step: open `index.html` or serve the folder (GitHub Pages).
+Free CV builder that runs fully in your browser. No server, no sign-up, no tracking, no AI services, no external fonts or libraries. It works offline once the page is open.
 
-**Live:** https://blackcv-builder.github.io/
-
-## How to use
-1. Click **Blank template** (manual, default) or pick a **fictional sample** by field, then edit the CV directly in the preview.
-2. Optional: open **AI writing**, paste client data, tick the consent box, and generate (uses the free Pollinations API, 1 request per 45 s).
-3. Paste a **job description** to compare keywords in the ATS score.
-4. Pick a template (Classic ATS, Modern, Compact), colors, font size. Use **Auto-fit to 2 pages**.
-5. **Download PDF** (real text) or print from the browser.
+Live: https://blackcv-builder.github.io/
 
 ## Features
-- Autosave in the browser (localStorage) and **Export / Import JSON** to reopen a client CV later.
-- Works offline: fonts are bundled (.ttf files in the repo root).
-- Privacy: manual mode never sends data anywhere. AI mode sends the pasted text to a third-party service, so avoid sensitive data.
-- Mobile layout, aria labels, focus outlines, reduced-motion support.
+- Arabic (RTL) and English (LTR) interface and CV output
+- Single-column ATS-safe layout with standard headings and real text
+- Local ATS checker with an optional job description keyword match
+- PDF via the browser print dialog (print CSS built in), plus plain text export
+- Autosave in the browser and JSON backup / restore
+- Design options: font, size, A4 or Letter, heading color, header alignment
 
-Made By BLack
+Open `index.html` directly from disk, or use the live link.
